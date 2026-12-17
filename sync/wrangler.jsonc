@@ -1,0 +1,8 @@
+{
+  "name": "rutin-sync",
+  "main": "src/worker.js",
+  "compat_date": "2026-12-01",
+  "kv_namespaces": [
+    { "binding": "RUTIN", "id": "KV_NAMESPACE_ID_PLACEHOLDER" }
+  ]
+}

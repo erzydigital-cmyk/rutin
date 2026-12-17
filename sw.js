@@ -1,5 +1,5 @@
 /* Rutin — app-shell service worker (cache-first + runtime cache for fonts) */
-const CACHE = "rutin-v1";
+const CACHE = "rutin-v2";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
